@@ -25,7 +25,7 @@ quote: ''
 estado: Un ejemplar localizado (Casa Fabre). Buen estado de conservación.
 potencial: ''
 fruto: ''
-molecular: No coincide con ninguna otra variedad de las identificadas en las bases de datos europeas de peral. Actualmente confirmada su presencia sólo en el Valle.
+molecular: Sólo constatada su existencia en Salazar. No hay registros fuera del Valle hasta el momento.
 valoracion: De las peras mejor valoradas y más conocidas en el pueblo.
 abundancia: ''
 origen: ''
