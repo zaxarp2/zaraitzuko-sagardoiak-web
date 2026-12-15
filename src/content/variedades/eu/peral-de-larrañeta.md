@@ -5,7 +5,7 @@ name: De Larrañeta
 status:
   - confirmed
 epoca: ''
-ambito: ''
+ambito: valle
 fueraNombres: ''
 extension: ''
 color: '#7c4a2b'

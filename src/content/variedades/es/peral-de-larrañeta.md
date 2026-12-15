@@ -5,7 +5,7 @@ name: De Larrañeta
 status:
   - confirmed
 epoca: ''
-ambito: ''
+ambito: valle
 fueraNombres: ''
 extension: ''
 color: '#7c4a2b'
@@ -24,9 +24,9 @@ fotos:
   - src: /uploads/20260921_172345.webp
     pie: ''
 otrosPueblos: []
-antig: Izal
+antig: Confirmada desde hace de cien años al menos
 quote: ''
-estado: Un ejemplar localizado (Casa Larrañeta), envejecido y con el tronco desgarrado.
+estado: Un ejemplar localizado (Casa Larrañeta), envejecido, con desgarro en el tronco.
 potencial: ''
 fruto: |-
    Tamaño pequeño-mediano. 
