@@ -26,10 +26,10 @@ fotos:
 otrosPueblos: []
 antig: Confirmada presencia desde hace al menos 120 años
 quote: ''
-estado: Un ejemplar localizado. Es u rebrote del tronco antiguo cortado.
+estado: Un ejemplar localizado. Es un rebrote del tronco antiguo cortado.
 potencial: ''
 fruto: ''
-molecular: Sólo constatada su existencia en Salazar. No hay registros fuera del Valle, hasta este momento.
+molecular: Sólo constatada su existencia en Salazar. No hay registros fuera del Valle, hasta el momento.
 valoracion: ''
 abundancia: ''
 origen: ''
