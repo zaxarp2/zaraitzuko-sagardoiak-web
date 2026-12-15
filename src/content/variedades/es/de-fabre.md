@@ -4,7 +4,7 @@ especie: pera
 name: De Fabre
 status:
   - confirmed
-epoca: ''
+epoca: media
 ambito: valle
 fueraNombres: ''
 extension: ''
