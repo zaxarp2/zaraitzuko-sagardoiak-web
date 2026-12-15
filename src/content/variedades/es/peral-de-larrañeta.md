@@ -1,7 +1,7 @@
 ---
 especie: pera
 'n': 2
-name: Peral de Larrañeta
+name: De Larrañeta
 status:
   - confirmed
 epoca: ''
@@ -26,7 +26,7 @@ fotos:
 otrosPueblos: []
 antig: Izal
 quote: ''
-estado: Un ejemplar localizado, envejecido y con desgarro en el tronco.
+estado: Un ejemplar localizado (Casa Larrañeta), envejecido y con el tronco desgarrado.
 potencial: ''
 fruto: |-
    Tamaño pequeño-mediano. 

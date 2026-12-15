@@ -1,7 +1,7 @@
 ---
 especie: pera
 'n': 2
-name: Peral de Larrañeta
+name: De Larrañeta
 status:
   - confirmed
 epoca: ''
