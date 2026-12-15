@@ -32,10 +32,7 @@ fruto: |-
    Tamaño pequeño-mediano. 
 
   Piel amarillenta cuando están bien maduras. Algunas presentan sobrecolor rosado donde les da el sol.
-molecular: |-
-  De momento, sólo constatada su existencia en Salazar.
-
-  No hay registros fuera del Valle.
+molecular: Sólo constatada su existencia en Salazar. No hay registros fuera del Valle hasta el momento.
 valoracion: Muy buenas.  Las comían asadas. Da casi todos los años.
 abundancia: ''
 origen: ''
