@@ -14,8 +14,11 @@ pueblos:
   - Ochagavía
 fotos:
   - src: /uploads/20260919_132446.webp
+    pie: ''
   - src: /uploads/20260919_132532.webp
+    pie: ''
   - src: /uploads/20260919_145126.webp
+    pie: ''
 otrosPueblos: []
 antig: ''
 quote: ''

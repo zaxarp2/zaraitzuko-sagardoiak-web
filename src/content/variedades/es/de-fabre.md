@@ -22,7 +22,7 @@ fotos:
 otrosPueblos: []
 antig: Más de cien años
 quote: ''
-estado: Un ejemplar localizado. Buen estado de conservación.
+estado: Un ejemplar localizado (Casa Fabre). Buen estado de conservación.
 potencial: ''
 fruto: ''
 molecular: No coincide con ninguna otra variedad de las identificadas en las bases de datos europeas de peral. Actualmente confirmada su presencia sólo en el Valle.
