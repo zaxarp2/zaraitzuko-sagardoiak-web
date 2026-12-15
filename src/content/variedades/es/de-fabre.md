@@ -26,7 +26,7 @@ estado: Un ejemplar localizado (Casa Fabre). Buen estado de conservación.
 potencial: ''
 fruto: ''
 molecular: No coincide con ninguna otra variedad de las identificadas en las bases de datos europeas de peral. Actualmente confirmada su presencia sólo en el Valle.
-valoracion: De las mejor valoradas y más conocidas en el pueblo.
+valoracion: De las peras mejor valoradas y más conocidas en el pueblo.
 abundancia: ''
 origen: ''
 recogida: |-
