@@ -4,7 +4,7 @@ especie: pera
 name: De Larrañeta
 status:
   - confirmed
-epoca: ''
+epoca: media
 ambito: valle
 fueraNombres: ''
 extension: ''
@@ -36,7 +36,7 @@ molecular: Sólo constatada su existencia en Salazar. No hay registros fuera del
 valoracion: Muy buenas.  Las comían asadas. Da casi todos los años.
 abundancia: ''
 origen: ''
-recogida: Son de invierno. Se conservan guardadas varios meses.
+recogida: Se las describe como pera de invierno. Se conservan guardadas varios meses.
 usos: Especialmente buenas asadas. También se consumían crudas.
 otrasCar: ''
 obs: ''

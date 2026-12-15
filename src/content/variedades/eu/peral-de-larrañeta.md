@@ -4,7 +4,7 @@ especie: pera
 name: De Larrañeta
 status:
   - confirmed
-epoca: ''
+epoca: media
 ambito: valle
 fueraNombres: ''
 extension: ''
