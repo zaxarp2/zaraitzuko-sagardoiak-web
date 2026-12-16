@@ -26,15 +26,15 @@ fotos:
 otrosPueblos: []
 antig: Confirmada presencia desde hace al menos 120 años
 quote: ''
-estado: Un ejemplar localizado. Es un rebrote del tronco antiguo cortado.
+estado: Un ejemplar localizado (Casa Beroki). Es un rebrote del antiguo tronco cortado.
 potencial: ''
 fruto: ''
 molecular: Sólo constatada su existencia en Salazar. No hay registros fuera del Valle, hasta el momento.
-valoracion: ''
+valoracion: Muy bien valoradas, especialmente por el sabor.
 abundancia: ''
 origen: ''
-recogida: ''
+recogida: Se recogen a finales de septiembre.
 usos: ''
 otrasCar: ''
-obs: ''
+obs: La informante nonagenaria de Casa Beroki, recuerda otro peral como este en casa de unos familiares,  en Domeño.
 ---
