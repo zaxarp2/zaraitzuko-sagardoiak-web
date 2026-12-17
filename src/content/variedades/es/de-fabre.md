@@ -39,6 +39,6 @@ otrasCar: |-
 
   También hay referencias a la firmeza de la carne: _“Son de carne muy tiesa, muy ricas”._
 
-  Una informante nonagenaria recuerda ir los niños a _“robar”_ estas peras a la salida del colegio.
+  Una informante nonagenaria recuerda ir de niños a _“robar”_ estas peras a la salida del colegio y ya era un árbol grande.
 obs: ''
 ---
