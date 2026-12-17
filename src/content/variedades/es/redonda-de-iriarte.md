@@ -21,9 +21,9 @@ otrosPueblos: []
 antig: Más de 100 años.
 quote: ''
 estado: |-
-  Un ejemplar adulto localizado (casa Iriarte). Se injertó con púas procedentes de un peral muy viejo ya desaparecido, que a su vez tenía 4 variedades de peras diferentes.
+  Un ejemplar adulto localizado (Casa Iriarte). Se injertó con púas procedentes de un peral muy viejo ya desaparecido, que a su vez tenía 4 variedades de peras diferentes.
 
-  En los últimos años, han realizado nuevos injertos de esta variedad en la Casa.
+  En los últimos años, han realizado algún injerto nuevo de la variedad en ramas de otros perales.
 potencial: ''
 fruto: |-
   Tamaño medio. Forma redondeada, muy singular.
