@@ -13,14 +13,17 @@ colorAlt: '#a06b3e'
 pueblos:
   - Ibilzieta
 fotos:
-  - src: /uploads/20260905_143813.webp
+  - src: /uploads/20260905_143813-1.webp
     pie: ''
-  - src: /uploads/20260905_143803.webp
+  - src: /uploads/20260905_143803-1.webp
     pie: ''
 otrosPueblos: []
 antig: Más de 100 años.
 quote: ''
-estado: Un ejemplar localizado. Se injertó con púas procedentes de un peral muy viejo ya desaparecido, que a su vez tenía 4 variedades de peras diferentes.
+estado: |-
+  Un ejemplar adulto localizado (casa Iriarte). Se injertó con púas procedentes de un peral muy viejo ya desaparecido, que a su vez tenía 4 variedades de peras diferentes.
+
+  En los últimos años, han realizado nuevos injertos de esta variedad en la Casa.
 potencial: ''
 fruto: |-
   Tamaño medio. Forma redondeada, muy singular.
