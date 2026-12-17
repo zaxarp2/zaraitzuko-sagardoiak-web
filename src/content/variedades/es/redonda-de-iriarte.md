@@ -12,7 +12,9 @@ color: '#7c4a2b'
 colorAlt: '#a06b3e'
 pueblos:
   - Ibilzieta
-fotos: []
+fotos:
+  - src: /uploads/20260905_143813.webp
+    pie: ''
 otrosPueblos: []
 antig: Más de 100 años.
 quote: ''
