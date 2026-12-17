@@ -15,6 +15,8 @@ pueblos:
 fotos:
   - src: /uploads/20260905_143813.webp
     pie: ''
+  - src: /uploads/20260905_143803.webp
+    pie: ''
 otrosPueblos: []
 antig: ''
 quote: ''
