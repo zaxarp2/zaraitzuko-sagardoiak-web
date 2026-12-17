@@ -24,8 +24,8 @@ antig: Más de cien años
 quote: ''
 estado: Un ejemplar localizado (Casa Fabre). Buen estado de conservación.
 potencial: ''
-fruto: Tamaño pequeño-mediano. Presencia de russeting por casi toda la piel.
-molecular: Sólo constatada su existencia en Salazar. No hay registros fuera del Valle hasta el momento.
+fruto: Tamaño pequeño-mediano. Presencia de russeting irregular por casi todo el fruto.
+molecular: Sólo constatada su existencia en Salazar. No hay registros fuera del Valle, hasta el momento.
 valoracion: De las peras mejor valoradas y más conocidas en el pueblo.
 abundancia: ''
 origen: ''
