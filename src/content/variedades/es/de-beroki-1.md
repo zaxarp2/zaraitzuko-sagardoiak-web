@@ -24,7 +24,7 @@ fotos:
   - src: /uploads/20260919_151039.webp
     pie: ''
 otrosPueblos: []
-antig: Confirmada presencia desde hace al menos 120 años
+antig: Confirmada presencia desde hace más de 120 años
 quote: ''
 estado: Un ejemplar localizado (Casa Beroki). Es un rebrote del antiguo tronco cortado.
 potencial: ''
