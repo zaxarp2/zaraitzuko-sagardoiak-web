@@ -14,16 +14,19 @@ pueblos:
   - Ibilzieta
 fotos: []
 otrosPueblos: []
-antig: Desde hace al menos 100 años.
+antig: Más de 100 años.
 quote: ''
-estado: Un ejemplar localizado. Se injertó con púas procedentes de un peral muy viejo ya desaparecido.
+estado: Un ejemplar localizado. Se injertó con púas procedentes de un peral muy viejo ya desaparecido, que a su vez tenía 4 variedades de peras diferentes.
 potencial: ''
-fruto: ''
+fruto: |-
+  Tamaño medio. Forma redondeada, muy singular.
+
+  Piel  fina, brillante, color verde-amarillenta, sobrecolor ligeramente rojo donde le da el sol.
 molecular: Sólo constatada su existencia en Salazar. No hay registros fuera del Valle hasta el momento.
 valoracion: Variedad especialmente apreciada por su sabor _"es excepcional"_ y su textura _"es muy fina, con poco grano"._
 abundancia: ''
 origen: ''
-recogida: ''
+recogida: En septiembre. No se conserva mucho tiempo tras la recogida
 usos: ''
 otrasCar: ''
 obs: ''
