@@ -29,10 +29,10 @@ quote: ''
 estado: Un ejemplar localizado (Casa Larrañeta), envejecido, con desgarro en el tronco.
 potencial: ''
 fruto: |-
-   Tamaño pequeño-mediano. 
+  Tamaño pequeño-mediano. 
 
   Piel amarillenta cuando están bien maduras. Algunas presentan sobrecolor rosado donde les da el sol.
-molecular: Sólo constatada su existencia en Salazar. No hay registros fuera del Valle hasta el momento.
+molecular: Sólo constatada su existencia en Salazar. No hay registros fuera del Valle, hasta el momento.
 valoracion: Muy buenas.  Las comían asadas. Da casi todos los años.
 abundancia: ''
 origen: ''
