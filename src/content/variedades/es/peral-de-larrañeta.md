@@ -24,7 +24,7 @@ fotos:
   - src: /uploads/20260921_172345.webp
     pie: ''
 otrosPueblos: []
-antig: Confirmada desde hace de cien años al menos
+antig: Más de cien años
 quote: ''
 estado: Un ejemplar localizado (Casa Larrañeta), envejecido, con desgarro en el tronco.
 potencial: ''
