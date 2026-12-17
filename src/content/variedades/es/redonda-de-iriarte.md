@@ -23,7 +23,7 @@ quote: ''
 estado: |-
   Un ejemplar adulto localizado (Casa Iriarte). Se injertó con púas procedentes de un peral muy viejo ya desaparecido, que a su vez tenía 4 variedades de peras diferentes.
 
-  En los últimos años, han realizado algún injerto nuevo de la variedad en ramas de otros perales.
+  En los últimos años, en la Casa han realizado algún injerto nuevo de la variedad en ramas de otros perales.
 potencial: ''
 fruto: |-
   Tamaño medio. Forma redondeada, muy singular.
