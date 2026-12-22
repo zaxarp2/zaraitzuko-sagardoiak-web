@@ -52,7 +52,7 @@ abundancia: En Ochagavía e Izalzu era una de las variedades más conocidas y ex
 origen: ''
 recogida: Cosecha a finales de septiembre, principios de octubre. _“Es de las primeras variedades de otoño en madurar. No aguanta mucho en el árbol, hay que cogerla rápido para que no se caiga”._  Se conservan hasta Navidad como tarde.
 usos: |-
-  Consumo en fresco nada más recogerlas o tras de un tiempo almacenadas para que maduren un poco más. Asadas. En compota con canela.
+  Consumo en fresco nada más recogerlas o tras un tiempo almacenadas para que maduren un poco más. También asadas o en compota con canela.
 
    Aún la siguen consumiendo en las casas donde se ha mantenido.
 otrasCar: ''

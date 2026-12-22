@@ -15,7 +15,9 @@ pueblos:
   - Izalzu
 fotos:
   - src: /fotos/muturbeltz/muturbeltz-01.jpg
+    pie: ''
   - src: /fotos/muturbeltz/muturbeltz-02.jpg
+    pie: ''
   - src: /uploads/Muturbeltz Benttura.webp
     pie: ''
   - src: /uploads/Muturbeltz Ripalda.webp
