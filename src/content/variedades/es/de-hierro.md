@@ -5,6 +5,8 @@ name: De Jandúa
 status:
   - confirmed
 epoca: tardia
+ambito: valle
+fueraNombres: ''
 extension: minoritaria
 color: '#a93838'
 colorAlt: '#c95050'
@@ -32,12 +34,20 @@ fotos:
   - src: /fotos/de-hierro/de-hierro-10.jpg
     pie: ''
 otrosPueblos: []
-ambito: valle
 antig: Más de 100 años
-quote: '"Son muy dulces, tienen un dulzor especial. Se cae la manzana después que las hojas "Son las que más se guardan".'
+quote: Son muy dulces, tienen un dulzor especial. Se cae la manzana después que las hojas. Son las que más se guardan.
 estado: Un ejemplar localizado en Izalzu (Casa Jandúa). Puede quedar alguno más.
 potencial: Gran interés por su maduración muy tardía, permanencia de la manzana en el árbol, singularidad,  sabor, presencia y larga conservación.
-fruto: Manzana de tamaño pequeño-medio, forma aplanada. Color de fondo amarillo, color superficial rojo-rosado. Piel lisa y brillante. Russeting en la cavidad del pedúnculo. Rabillo de longitud y grosor medios. Carne blanca, firmeza, acidez y dulzor altos.
+fruto: |-
+  Manzana de tamaño pequeño-medio, forma aplanada. 
+
+  Color de fondo amarillo, color superficial rojo-rosado. 
+
+  Piel lisa y brillante. Russeting en la cavidad del pedúnculo. 
+
+  Rabillo de longitud y grosor medios. 
+
+  Carne blanca, firmeza, acidez y dulzor altos.
 molecular: No hay coincidencia con ninguna variedad recogida en bancos de germoplasma.
 valoracion: 'Variedad muy apreciada por su sabor: _“son muy dulces, tienen un dulzor especial”_, maduración tardía: _“se cae la manzana después que las hojas”_, resistencia al frío, larga conservación tras la recogida: _“son las que más se guardan”_ y seguridad en la producción anual.'
 abundancia: ''

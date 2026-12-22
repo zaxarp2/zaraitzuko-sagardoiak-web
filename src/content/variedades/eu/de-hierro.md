@@ -5,6 +5,8 @@ name: De Jandúa
 status:
   - confirmed
 epoca: tardia
+ambito: valle
+fueraNombres: ''
 extension: minoritaria
 color: '#a93838'
 colorAlt: '#c95050'
@@ -12,17 +14,26 @@ pueblos:
   - Izalzu
 fotos:
   - src: /fotos/de-hierro/de-hierro-08.jpg
+    pie: ''
   - src: /fotos/de-hierro/de-hierro-07.jpg
+    pie: ''
   - src: /fotos/de-hierro/de-hierro-06.jpg
+    pie: ''
   - src: /fotos/de-hierro/de-hierro-09.jpg
+    pie: ''
   - src: /fotos/de-hierro/de-hierro-05.jpg
+    pie: ''
   - src: /fotos/de-hierro/de-hierro-01.jpg
+    pie: ''
   - src: /fotos/de-hierro/de-hierro-02.jpg
+    pie: ''
   - src: /fotos/de-hierro/de-hierro-03.jpg
+    pie: ''
   - src: /fotos/de-hierro/de-hierro-04.jpg
+    pie: ''
   - src: /fotos/de-hierro/de-hierro-10.jpg
+    pie: ''
 otrosPueblos: []
-ambito: valle
 antig: 100 urte baino gehiago
 quote: Son muy dulces, tienen un dulzor especial. Se cae la manzana después que las hojas. Son las que más se guardan.
 estado: 'Bi ale lokalizatuak: bata Izalzun (Jandúa Etxea), bestea Izalen (Ballaz Etxea).'
