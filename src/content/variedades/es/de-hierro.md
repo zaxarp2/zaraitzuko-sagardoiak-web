@@ -47,7 +47,7 @@ fruto: |-
 
   Rabillo de longitud y grosor medios. 
 
-  Carne blanca, firmeza, acidez y dulzor altos.
+  Carne blanca. Firmeza, acidez y dulzor altos.
 molecular: No hay coincidencia con ninguna variedad recogida en bancos de germoplasma.
 valoracion: 'Variedad muy apreciada por su sabor: _“son muy dulces, tienen un dulzor especial”_, maduración tardía: _“se cae la manzana después que las hojas”_, resistencia al frío, larga conservación tras la recogida: _“son las que más se guardan”_ y seguridad en la producción anual.'
 abundancia: ''
