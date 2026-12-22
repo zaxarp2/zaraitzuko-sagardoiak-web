@@ -23,15 +23,9 @@ fotos:
     pie: ''
   - src: /fotos/de-hierro/de-hierro-05.jpg
     pie: ''
-  - src: /fotos/de-hierro/de-hierro-01.jpg
-    pie: ''
   - src: /fotos/de-hierro/de-hierro-02.jpg
     pie: ''
   - src: /fotos/de-hierro/de-hierro-03.jpg
-    pie: ''
-  - src: /fotos/de-hierro/de-hierro-04.jpg
-    pie: ''
-  - src: /fotos/de-hierro/de-hierro-10.jpg
     pie: ''
 otrosPueblos: []
 antig: Más de 100 años
