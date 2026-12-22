@@ -51,7 +51,7 @@ molecular: |-
   [[1]](#_ftnref1) Urrestarazu, J., Denancé, C., Ravon, E. et al. Analysis of the genetic diversity and structure across a wide range of germplasm reveals prominent gene flow in apple at the European level. BMC Plant Biol 16, 130 (2016). https://doi.org/10.1186/s12870-016-0818-0
 
   [[2]](#_ftnref2)[https://es.wikipedia.org/wiki/Beauty_of_Bath\_(manzana)](https://es.wikipedia.org/wiki/Beauty_of_Bath_\(manzana\))
-valoracion: Apreciadas especialmente _“por ser las primeras que venían”_.  También por su vistosidad. Algunas personas aprecian el sabor, otras sin embargo, las definen como _“sosas”_.
+valoracion: Apreciadas especialmente _“por ser las primeras que venían”_.  También por su vistosidad. Algunas personas valoran positivamente su sabor, otras sin embargo, las definen como _“sosas”_.
 abundancia: Era una variedad extendida en ambos pueblos, presente en numerosas casas.
 origen: ''
 recogida: |-

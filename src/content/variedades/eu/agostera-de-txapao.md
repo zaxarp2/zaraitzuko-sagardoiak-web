@@ -15,6 +15,7 @@ pueblos:
   - Izalzu
 fotos:
   - src: /fotos/agostera-de-txapao/agostera-de-txapao-01.jpg
+    pie: ''
   - src: /fotos/agostera-de-txapao/agostera-de-txapao-02.jpg
     pie: 'Argazkia: Gloria Azkoiti (Pedro Blas Etxea)'
   - src: /uploads/20260723_195612.webp
