@@ -34,7 +34,7 @@ quote: Tiene mucho sabor, es viva, muy jugosa, ácida…
 estado: |-
   Varios ejemplares localizados, algunos de ellos centenarios y muy envejecidos. En Ochagavía (Casa Pedro Andía, Casa Portal, Casa Sangüesino), en Esparza (Casa Balisa, procedente de Ochagavía).
 
-  Quedan más árboles vivos. En los últimos años se han realizado nuevos injertos con púas procedentes del _Beltzo_ centenario de Ochagavía, por hortelanos locales. También se han reintroducido ejemplares con este proyecto de recuperación.
+  En los últimos años se han realizado nuevos injertos con púas procedentes del _Beltzo_ centenario de Ochagavía, por hortelanos locales. También se han reintroducido ejemplares con este proyecto de recuperación.
 potencial: Variedad de gran interés para su reintroducción por su apreciado sabor, larga conservación, rusticidad, presencia centenaria en el valle y ausencia de registros en otros lugares.
 fruto: |-
   Manzana achatada, tamaño pequeño-mediano. 
