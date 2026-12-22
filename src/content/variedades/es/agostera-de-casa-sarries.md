@@ -5,6 +5,8 @@ name: Agostera de Casa Sarriés
 status:
   - confirmed
 epoca: temprana
+ambito: valle
+fueraNombres: ''
 extension: ''
 color: '#d6b24a'
 colorAlt: '#c9573c'
@@ -26,12 +28,20 @@ fotos:
   - src: /uploads/20260909_101318.webp
     pie: ''
 otrosPueblos: []
-ambito: valle
 antig: Más de 100 años
 quote: ''
 estado: Un ejemplar localizado (Casa Sarriés), Izalzu.
 potencial: De interés por su carácter temprano, vistosidad, sabor y singularidad.
-fruto: Manzana de tamaño medio-grande, forma aplanada globulosa. Color de fondo amarillo. Color superficial rojo-rosado, tamaño medio, forma estriada, jaspeada. Piel lisa y brillante. Russeting ausente o muy débil. Rabillo de longitud y grosor medios. Carne amarillenta, firmeza media. Acidez y dulzor medios.
+fruto: |-
+  Manzana de tamaño medio-grande, forma aplanada globulosa. 
+
+  Color de fondo amarillo. Color superficial rojo-rosado, tamaño medio, forma estriada, jaspeada. 
+
+  Piel lisa y brillante. Russeting ausente o muy débil.
+
+   Rabillo de longitud y grosor medios. 
+
+  Carne amarillenta, firmeza media. Acidez y dulzor medios.
 molecular: Esta variedad no coincide con ninguna de las conservadas en las colecciones de referencia de manzano.
 valoracion: |-
   Variedad apreciada por su precocidad, tamaño, vistosidad y sabor.

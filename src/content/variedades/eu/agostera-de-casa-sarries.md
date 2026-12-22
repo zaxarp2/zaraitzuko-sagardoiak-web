@@ -5,6 +5,8 @@ name: Agostera de Casa Sarriés
 status:
   - confirmed
 epoca: temprana
+ambito: valle
+fueraNombres: ''
 extension: ''
 color: '#d6b24a'
 colorAlt: '#c9573c'
@@ -12,8 +14,11 @@ pueblos:
   - Izalzu
 fotos:
   - src: /fotos/agostera-de-casa-sarries/agostera-de-casa-sarries-01.jpg
+    pie: ''
   - src: /fotos/agostera-de-casa-sarries/agostera-de-casa-sarries-02.jpg
+    pie: ''
   - src: /fotos/agostera-de-casa-sarries/agostera-de-casa-sarries-03.jpg
+    pie: ''
   - src: /uploads/20260821_103929.webp
     pie: ''
   - src: /uploads/20260821_103909.webp
@@ -23,7 +28,6 @@ fotos:
   - src: /uploads/20260909_101318.webp
     pie: ''
 otrosPueblos: []
-ambito: valle
 antig: 100 urte baino gehiago
 quote: ''
 estado: Ale bat aurkitu da (Sarriés Etxea), Izaltzun.
