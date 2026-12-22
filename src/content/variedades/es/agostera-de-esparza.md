@@ -29,7 +29,7 @@ otrosPueblos: []
 antig: Al menos 80 años
 quote: ''
 estado: Sólo un ejemplar localizado, en Esparza (Casa Maisterra).
-potencial: Interés para multiplicación en el Valle por su maduración temprana y apreciado sabor.
+potencial: Interés para su multiplicación en el Valle por su maduración temprana y apreciado sabor.
 fruto: |-
   Manzana de forma aplanada-globulosa y tamaño pequeño-medio. 
 
@@ -46,7 +46,7 @@ valoracion: |-
   Las personas de Esparza que la consumen y la mantienen, la valoran muy positivamente.
 abundancia: ''
 origen: ''
-recogida: Cosecha en agosto. Cuando se recoge ya está lista para consumir. No se conserva mucho una vez recogida (hasta septiembre normalmente).
+recogida: 'Cosecha: en agosto. Cuando se recoge ya está lista para consumir. No se conserva mucho una vez recogida (hasta septiembre normalmente).'
 usos: Consumo en fresco.
 otrasCar: ''
 obs: |-

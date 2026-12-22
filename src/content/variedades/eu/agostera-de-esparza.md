@@ -14,8 +14,11 @@ pueblos:
   - Esparza
 fotos:
   - src: /fotos/agostera-de-esparza/agostera-de-esparza-03.jpg
+    pie: ''
   - src: /fotos/agostera-de-esparza/agostera-de-esparza-02.jpg
+    pie: ''
   - src: /fotos/agostera-de-esparza/agostera-de-esparza-01.jpg
+    pie: ''
   - src: /uploads/IMG-20260801-WA0007.webp
     pie: ''
   - src: /uploads/IMG-20260801-WA0006.webp
